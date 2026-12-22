@@ -1,0 +1,23 @@
+title: 中英双语精品咖啡馆复古海报
+title_en: Bilingual Chinese-English Specialty Coffee Poster
+author: "Fooocus.one"
+author_link: https://fooocus.one/z-image
+source_links:
+  - url: https://fooocus.one/z-image
+image: bilingual_coffee_poster.png
+alt_text: Z-Image 生成的中英双语精品咖啡馆海报，包含清晰汉字与英文排版
+alt_text_en: Bilingual Chinese and English specialty coffee poster generated with Z-Image showing crisp typography
+prompt: |
+  一张极简主义精品咖啡馆宣传海报，画面中央是一杯拉花精致的热拿铁俯拍特写，暖木桌面搭配自然晨光阴影。海报顶部居中印有清晰粗体英文标题 "MORNING ROAST"，下方配以工整中文副标题 "每日现烘 · 手冲精品咖啡"，右下角小字标注 "EST. 2026 | TOKYO & SHANGHAI"。字体排版整洁无错字，胶片质感色调，平面设计印刷级清晰度。
+prompt_en: |
+  A minimalist specialty coffee shop promotional poster featuring a centered top-down photograph of a ceramic cup of hot latte with crisp rosetta art on a warm oak table with soft morning shadows. Clean bold English headline at the top reading "MORNING ROAST", paired underneath with sharp Chinese subtitle "每日现烘 · 手冲精品咖啡", and small clean footer text at bottom right "EST. 2026 | TOKYO & SHANGHAI". Accurate bilingual typography with no garbled characters, editorial print design aesthetic.
+prompt_note: |
+  使用 Z-Image 8 步纯文生图直接生成，可替换引号内的中英文品牌文案与画幅比例。
+prompt_note_en: |
+  Generated directly with Z-Image 8-step text-to-image; replace quoted bilingual headline text as needed.
+reference_note: |
+  纯文生图案例，无需上传参考图。
+reference_note_en: |
+  Pure text-to-image example; no reference image required.
+submitter: "elizabeth993300-del"
+submitter_link: "https://fooocus.one/z-image"
